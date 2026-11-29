@@ -220,8 +220,8 @@ export function EasyStepByStepSetupGuide() {
   const setupSteps = [
     {
       id: 'download-software',
-      title: 'Download the Latest Software',
-      description: 'Get the latest printer drivers and software designed for optimal performance and compatibility. Always download the official version to ensure smooth installation and reliable printing results.',
+      title: 'Access Manufacturer Support',
+      description: 'Find Compatible Printer Support and software designed for optimal performance and compatibility. Always download the official version to ensure smooth installation and reliable printing results.',
       image: '/assets/setup-download-software.webp',
       imageAlt: 'Laptop displaying printer software download instructions'
     },
@@ -234,8 +234,8 @@ export function EasyStepByStepSetupGuide() {
     },
     {
       id: 'install-drivers',
-      title: 'Install the Printer Drivers',
-      description: 'Run the downloaded setup file and follow the on-screen instructions to install the required drivers. This ensures your printer communicates correctly with your computer or mobile device.',
+      title: 'Follow Driver Setup Instructions',
+      description: "Follow the Manufacturer's Installation Guide and follow the on-screen instructions to install the required drivers. This ensures your printer communicates correctly with your computer or mobile device.",
       image: '/assets/setup-install-drivers.webp',
       imageAlt: 'Computer displaying printer driver installation'
     },
@@ -277,7 +277,7 @@ export function EasyStepByStepSetupGuide() {
                 <span className="w-6 h-6 rounded-full bg-[#0096D6] text-white flex items-center justify-center text-xs font-bold shadow-xs">
                   2
                 </span>
-                <span>Download Drivers</span>
+                <span>Find Official Printer Software</span>
               </div>
 
               <ChevronRight className="w-4 h-4 text-slate-400 flex-shrink-0" />
@@ -361,23 +361,23 @@ export function EasyStepByStepSetupGuide() {
                 {/* Main Headline */}
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
                   Set Up Your Printer with{' '}
-                  <span className="text-[#0096D6]">Easy, Step-by-Step Guidance</span>
+                  <span className="text-[#0096D6]">Clear, Step-by-Step Guidance</span>
                 </h1>
 
-                {/* Supporting Paragraph */}
+                {/* Description Paragraph */}
                 <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-                  From first-time installation to wireless connectivity and everyday printing issues, find clear instructions to get your printer working smoothly.
+                  Find helpful instructions for printer installation, wireless connectivity, driver configuration and common printing issues. Get your printer ready with simple, easy-to-follow guidance.
                 </p>
 
                 {/* Action Buttons */}
                 <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 w-full sm:w-auto">
                   <button
                     type="button"
-                    aria-label="Start Printer Setup"
+                    aria-label="Get Printer Setup Assistance"
                     className="bg-[#0096D6] hover:bg-[#0077B5] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider px-7 py-3.5 rounded-xl shadow-lg shadow-[#0096D6]/20 inline-flex items-center justify-center gap-2.5 cursor-pointer transition-all focus:outline-none"
                   >
                     <Printer className="w-4 h-4 sm:w-5 sm:h-5 text-white" strokeWidth={2} />
-                    <span>Start Printer Setup</span>
+                    <span>Get Printer Setup Assistance</span>
                   </button>
 
                   <button
@@ -1736,7 +1736,7 @@ export function EasyStepByStepSetupGuide() {
           </div>
         </section>
 
-        {/* FINAL CUSTOMER SUPPORT CTA SECTION */}
+        {/* FINAL CUSTOMER ASSISTANCE CTA SECTION */}
         <section className="py-12 sm:py-16 lg:py-20 bg-white border-t border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="bg-[#EFF6FC] rounded-3xl border border-blue-100/90 p-8 sm:p-10 lg:p-12 shadow-[0_2px_16px_rgba(0,150,214,0.06)]">
@@ -1745,40 +1745,40 @@ export function EasyStepByStepSetupGuide() {
                 {/* Left Column: Content & CTA */}
                 <div className="lg:col-span-7 flex flex-col items-start text-left">
                   <span className="inline-block text-[11px] sm:text-xs font-bold tracking-wider text-[#0096D6] uppercase bg-white px-3.5 py-1.5 rounded-full mb-4 border border-blue-100">
-                    PERSONALIZED PRINTER SUPPORT
+                    PERSONALIZED PRINTER ASSISTANCE
                   </span>
 
                   <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                    Still Need Help with HP Printer Setup &amp; Troubleshooting?
+                    Need Help Setting Up Your HP Printer?
                   </h2>
 
                   <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl">
-                    If you&apos;re still experiencing issues after following the setup and troubleshooting instructions, our support team is here to help. Get personalized guidance for printer installation, offline errors, Wi-Fi connectivity, driver issues, and scanning problems.
+                    Having trouble with printer installation, offline errors, Wi-Fi connectivity, drivers or scanning? Connect with our team for personalized guidance and help with your printer setup.
                   </p>
 
                   <div className="mt-7 flex flex-col items-stretch sm:items-start w-full sm:w-auto">
                     <button
                       type="button"
                       onClick={handleOpenLiveChat}
-                      aria-label="Click for Live Chat Assistance - Open Live Chat"
+                      aria-label="Chat with a Printer Specialist - Open Live Chat"
                       className="bg-[#0096D6] hover:bg-[#0077B5] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-lg shadow-[#0096D6]/20 inline-flex items-center justify-center gap-2.5 cursor-pointer transition-all focus:outline-none w-full sm:w-auto"
                     >
                       <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 text-white" strokeWidth={2} />
-                      <span>Click for Live Chat Assistance</span>
+                      <span>Chat with a Printer Specialist</span>
                     </button>
 
                     <p className="mt-3 text-xs sm:text-sm text-slate-500 leading-normal text-center sm:text-left">
-                      Get guidance for setup, connectivity, and common printer problems.
+                      Get step-by-step guidance for printer setup, connectivity and common printing issues.
                     </p>
                   </div>
                 </div>
 
-                {/* Right Column: Support Agent Image */}
+                {/* Right Column: Assistance Agent Image */}
                 <div className="lg:col-span-5 flex justify-center">
                   <div className="relative w-full max-w-lg lg:max-w-none overflow-hidden rounded-2xl border border-slate-200/90 shadow-md bg-white">
                     <img
                       src="/assets/printer-support-agent.webp"
-                      alt="Customer support representative wearing a headset at a computer"
+                      alt="Customer assistance representative wearing a headset at a computer"
                       className="w-full h-auto aspect-[4/3] object-cover select-none"
                       loading="lazy"
                       draggable={false}
