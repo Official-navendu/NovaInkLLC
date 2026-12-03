@@ -23,7 +23,7 @@ import { ReturnPolicy } from './pages/ReturnPolicy'
 import { BuyersGuide } from './pages/BuyersGuide'
 import { Blog } from './pages/Blog'
 import { BlogDetail } from './pages/BlogDetail'
-import { EasyStepByStepSetupGuide } from './pages/EasyStepByStepSetupGuide'
+// Temporarily disabled route: /easy-step-by-step-setup-guide (component preserved in ./pages/EasyStepByStepSetupGuide)
 import { FindPrinter } from './pages/FindPrinter'
 import { SetUpYourPrinter } from './pages/SetUpYourPrinter'
 import { PrinterSetupError } from './pages/PrinterSetupError'
@@ -49,7 +49,6 @@ export default function App() {
           <Route path="/product/:slug" element={<ProductDetails />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogDetail />} />
-          <Route path="/easy-step-by-step-setup-guide" element={<EasyStepByStepSetupGuide />} />
           <Route path="/find-printer" element={<FindPrinter />} />
           <Route path="/set-up-your-printer" element={<SetUpYourPrinter />} />
           <Route path="/printer-setup-error" element={<PrinterSetupError />} />

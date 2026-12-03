@@ -3,6 +3,15 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import paymentHandler from './api/payments/create.js'
 import orderHandler from './api/orders/create.js'
+import notFoundHandler from './api/not-found.js'
+
+function disabledRouteMiddleware(req, res, next) {
+  const pathname = (req.url || '').split('?')[0].split('#')[0]
+  if (pathname === '/easy-step-by-step-setup-guide' || pathname.startsWith('/easy-step-by-step-setup-guide/')) {
+    return notFoundHandler(req, res)
+  }
+  return next()
+}
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
@@ -28,6 +37,8 @@ export default defineConfig(({ mode }) => {
       {
         name: 'local-api-dev-server',
         configureServer(server) {
+          server.middlewares.use(disabledRouteMiddleware)
+
           // 1. Payment creation endpoint (/api/payments/create)
           server.middlewares.use('/api/payments/create', async (req, res) => {
             let body = ''
@@ -77,6 +88,9 @@ export default defineConfig(({ mode }) => {
               await orderHandler(req, mockRes)
             })
           })
+        },
+        configurePreviewServer(server) {
+          server.middlewares.use(disabledRouteMiddleware)
         }
       }
     ]

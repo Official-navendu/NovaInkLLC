@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { 
   Loader2, 
   CheckCircle2, 
@@ -318,13 +318,13 @@ export function FindPrinter() {
                       <div className="mt-2 flex flex-wrap sm:flex-nowrap gap-2">
                         {searchResult.mode === 'setup' ? (
                           <>
-                            <Link
-                              to="/easy-step-by-step-setup-guide#hp-setup-guide"
+                            <button
+                              type="button"
                               className="flex-1 bg-[#0096D6] hover:bg-[#0077B5] text-white text-[11px] font-semibold px-2.5 py-1.5 rounded-md inline-flex items-center justify-center gap-1.5 transition-colors shadow-xs truncate"
                             >
                               <FileText className="w-3 h-3 shrink-0" />
                               <span className="truncate">Open Setup Guide</span>
-                            </Link>
+                            </button>
                             
                             <button
                               type="button"
@@ -337,13 +337,13 @@ export function FindPrinter() {
                           </>
                         ) : (
                           <>
-                            <Link
-                              to="/easy-step-by-step-setup-guide#hp-offline-troubleshooting"
+                            <button
+                              type="button"
                               className="flex-1 bg-[#0096D6] hover:bg-[#0077B5] text-white text-[11px] font-semibold px-2.5 py-1.5 rounded-md inline-flex items-center justify-center gap-1.5 transition-colors shadow-xs truncate"
                             >
                               <RefreshCw className="w-3 h-3 shrink-0" />
                               <span className="truncate">View Fixes</span>
-                            </Link>
+                            </button>
 
                             <button
                               type="button"

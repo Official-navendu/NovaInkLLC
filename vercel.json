@@ -39,6 +39,14 @@
   ],
   "rewrites": [
     {
+      "source": "/easy-step-by-step-setup-guide",
+      "destination": "/api/not-found"
+    },
+    {
+      "source": "/easy-step-by-step-setup-guide/(.*)",
+      "destination": "/api/not-found"
+    },
+    {
       "source": "/api/(.*)",
       "destination": "/api/$1"
     },
